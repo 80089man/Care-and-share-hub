@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Charity - Care & Share Hub</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Enhanced Background floating blobs -->
+    <div class="bg-shapes" aria-hidden="true">
+        <div class="blob b1 parallax-el"></div>
+        <div class="blob b2 parallax-el"></div>
+        <div class="blob b3 parallax-el"></div>
+        <div class="blob b4 parallax-el"></div>
+        <div class="blob b5 parallax-el"></div>
+    </div>
+
+    <!-- Enhanced Header -->
+    <header class="enhanced-header">
+        <div class="header-content">
+            <h1 class="logo-text">
+                <i class="fas fa-heartbeat"></i> Care & Share Hub
+            </h1>
+            <nav class="enhanced-nav">
+                <a href="index.html" class="nav-link">
+                    <i class="fas fa-home"></i>
+                    <span>Home</span>
+                </a>
+                <a href="healthcare.html" class="nav-link">
+                    <i class="fas fa-heartbeat"></i>
+                    <span>Health Care</span>
+                </a>
+                <a href="charity.html" class="nav-link active">
+                    <i class="fas fa-hands-helping"></i>
+                    <span>Charity</span>
+                </a>
+                <a href="index.html#contact" class="nav-link">
+                    <i class="fas fa-envelope"></i>
+                    <span>Contact</span>
+                </a>
+            </nav>
+        </div>
+        <div class="header-glow"></div>
+    </header>
+
+    <!-- Enhanced Charity Hero Section -->
+    <section class="charity-hero enhanced-charity-hero">
+        <div class="charity-hero-content">
+            <div class="charity-badge">
+                <i class="fas fa-heart"></i>
+                <span>Make a Real Difference</span>
+            </div>
+            
+            <h2 class="charity-title">
+                <span class="title-line">Support Causes That</span>
+                <span class="title-highlight">Matter Most</span>
+            </h2>
+            
+            <p class="charity-description">
+                Join thousands of donors making a positive impact worldwide. Every contribution, 
+                <span class="highlight-text">no matter the size</span>, creates meaningful change in people's lives.
+            </p>
+            
+            <div class="charity-stats-hero">
+                <div class="stat-item">
+                    <span class="stat-number" data-target="2847">0</span>
+                    <span class="stat-label">Lives Impacted</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" data-target="156">0</span>
+                    <span class="stat-label">K Raised</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" data-target="4">0</span>
+                    <span class="stat-label">Active Charities</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" data-target="98">0</span>
+                    <span class="stat-label">% Transparency</span>
+                </div>
+            </div>
+            
+            <div class="charity-cta-group">
+                <button id="specificDonationBtn" class="charity-cta primary-cta">
+                    <i class="fas fa-hand-holding-heart"></i>
+                    <span>Specific Donation</span>
+                    <div class="cta-glow"></div>
+                </button>
+                <button id="variousDonationBtn" class="charity-cta secondary-cta">
+                    <i class="fas fa-gift"></i>
+                    <span>Various Donation</span>
+                </button>
+            </div>
+        </div>
+        
+        <!-- Floating elements -->
+        <div class="floating-elements">
+            <div class="float-icon heart-icon"></div>
+            <div class="float-icon star-icon"></div>
+            <div class="float-icon circle-icon"></div>
+        </div>
+    </section>
+
+    <!-- Enhanced Wave Separator -->
+    <div class="wave-separator" aria-hidden="true">
+        <svg viewBox="0 0 1440 120" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+            <path d="M0,64L80,69.3C160,75,320,85,480,90.7C640,96,800,96,960,85.3C1120,75,1280,53,1360,42.7L1440,32L1440,120L1360,120C1280,120,1120,120,960,120C800,120,640,120,480,120C320,120,160,120,80,120L0,120Z" fill="#f9f9ff"></path>
+        </svg>
+    </div>
+
+    <!-- Enhanced Featured Charities Section -->
+    <section class="featured-charities enhanced-charities">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">
+                    <i class="fas fa-hands-helping"></i>
+                    Our Partner Charities
+                </h2>
+                <p class="section-subtitle">Verified organizations making real impact in communities worldwide</p>
+            </div>
+            
+            <div class="charities-grid enhanced-charities-grid">
+                <article class="charity-card enhanced-charity-card" data-charity-id="1">
+                    <div class="charity-card-header">
+                        <div class="charity-icon">
+                            <i class="fas fa-hospital"></i>
+                        </div>
+                        <div class="charity-badge">Healthcare</div>
+                    </div>
+                    <h4>Medical Aid Foundation</h4>
+                    <p>Providing essential medical care and supplies to underserved communities. Focus on maternal health and child nutrition programs.</p>
+                    <div class="charity-meta">
+                        <span class="focus"><i class="fas fa-crosshairs"></i> Healthcare</span>
+                        <span class="region"><i class="fas fa-globe"></i> Nationwide</span>
+                    </div>
+                    <div class="charity-progress">
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 85%"></div>
+                        </div>
+                        <span class="progress-text">85% of goal reached</span>
+                    </div>
+                    <button class="charity-donate-btn" data-charity-id="1">
+                        <i class="fas fa-heart"></i>
+                        <span>Donate Now</span>
+                    </button>
+                </article>
+                
+                <article class="charity-card enhanced-charity-card" data-charity-id="2">
+                    <div class="charity-card-header">
+                        <div class="charity-icon">
+                            <i class="fas fa-graduation-cap"></i>
+                        </div>
+                        <div class="charity-badge">Education</div>
+                    </div>
+                    <h4>Education First Initiative</h4>
+                    <p>Building schools and providing educational resources to children in rural areas. Empowering communities through knowledge.</p>
+                    <div class="charity-meta">
+                        <span class="focus"><i class="fas fa-crosshairs"></i> Education</span>
+                        <span class="region"><i class="fas fa-globe"></i> Rural Areas</span>
+                    </div>
+                    <div class="charity-progress">
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 72%"></div>
+                        </div>
+                        <span class="progress-text">72% of goal reached</span>
+                    </div>
+                    <button class="charity-donate-btn" data-charity-id="2">
+                        <i class="fas fa-heart"></i>
+                        <span>Donate Now</span>
+                    </button>
+                </article>
+                
+                <article class="charity-card enhanced-charity-card" data-charity-id="3">
+                    <div class="charity-card-header">
+                        <div class="charity-icon">
+                            <i class="fas fa-home"></i>
+                        </div>
+                        <div class="charity-badge">Housing</div>
+                    </div>
+                    <h4>Shelter Hope Foundation</h4>
+                    <p>Creating safe housing solutions for families in need. Emergency shelters and long-term housing programs for vulnerable communities.</p>
+                    <div class="charity-meta">
+                        <span class="focus"><i class="fas fa-crosshairs"></i> Housing</span>
+                        <span class="region"><i class="fas fa-globe"></i> Urban Centers</span>
+                    </div>
+                    <div class="charity-progress">
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 93%"></div>
+                        </div>
+                        <span class="progress-text">93% of goal reached</span>
+                    </div>
+                    <button class="charity-donate-btn" data-charity-id="3">
+                        <i class="fas fa-heart"></i>
+                        <span>Donate Now</span>
+                    </button>
+                </article>
+                
+                <article class="charity-card enhanced-charity-card" data-charity-id="4">
+                    <div class="charity-card-header">
+                        <div class="charity-icon">
+                            <i class="fas fa-leaf"></i>
+                        </div>
+                        <div class="charity-badge">Environment</div>
+                    </div>
+                    <h4>Green Future Alliance</h4>
+                    <p>Environmental conservation and sustainable development projects. Protecting our planet for future generations through innovative solutions.</p>
+                    <div class="charity-meta">
+                        <span class="focus"><i class="fas fa-crosshairs"></i> Environment</span>
+                        <span class="region"><i class="fas fa-globe"></i> National Parks</span>
+                    </div>
+                    <div class="charity-progress">
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 68%"></div>
+                        </div>
+                        <span class="progress-text">68% of goal reached</span>
+                    </div>
+                    <button class="charity-donate-btn" data-charity-id="4">
+                        <i class="fas fa-heart"></i>
+                        <span>Donate Now</span>
+                    </button>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Enhanced Impact Section -->
+    <section class="impact-section enhanced-impact-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">
+                    <i class="fas fa-chart-line"></i>
+                    Your Impact Matters
+                </h2>
+                <p class="section-subtitle">See how your contributions create real change</p>
+            </div>
+            
+            <div class="impact-grid enhanced-impact-grid">
+                <div class="impact-item enhanced-impact-item">
+                    <div class="impact-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <h4>Direct Impact</h4>
+                    <p>100% of your donation goes directly to the chosen cause. No hidden fees or administrative costs deducted from your contribution.</p>
+                    <div class="impact-stats">
+                        <span class="impact-number">100%</span>
+                        <span class="impact-label">Direct to Cause</span>
+                    </div>
+                </div>
+                
+                <div class="impact-item enhanced-impact-item">
+                    <div class="impact-icon">
+                        <i class="fas fa-chart-bar"></i>
+                    </div>
+                    <h4>Full Transparency</h4>
+                    <p>Track your donation's journey with detailed reports and real-time updates on project progress and impact metrics.</p>
+                    <div class="impact-stats">
+                        <span class="impact-number">98%</span>
+                        <span class="impact-label">Transparency Score</span>
+                    </div>
+                </div>
+                
+                <div class="impact-item enhanced-impact-item">
+                    <div class="impact-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h4>Community Power</h4>
+                    <p>Join thousands of donors making a difference. Every contribution, no matter the size, creates positive change in communities.</p>
+                    <div class="impact-stats">
+                        <span class="impact-number">2,847</span>
+                        <span class="impact-label">Lives Impacted</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Enhanced Testimonials Section -->
+    <section class="charity-testimonials">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">
+                    <i class="fas fa-star"></i>
+                    Donor Stories
+                </h2>
+                <p class="section-subtitle">Hear from our generous donors about their experience</p>
+            </div>
+            
+            <div class="testimonials-grid">
+                <div class="testimonial-card enhanced-testimonial-card">
+                    <div class="testimonial-header">
+                        <div class="user-avatar">
+                            <img src="https://randomuser.me/api/portraits/women/32.jpg" alt="Sarah">
+                        </div>
+                        <div class="user-info">
+                            <h4>Sarah Johnson</h4>
+                            <div class="rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p>"I've been donating monthly for over a year now. The transparency reports show exactly how my money is being used. It's amazing to see the real impact!"</p>
+                    <div class="testimonial-badge">
+                        <i class="fas fa-user-check"></i>
+                        <span>Monthly Donor</span>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card enhanced-testimonial-card">
+                    <div class="testimonial-header">
+                        <div class="user-avatar">
+                            <img src="https://randomuser.me/api/portraits/men/45.jpg" alt="Michael">
+                        </div>
+                        <div class="user-info">
+                            <h4>Michael Chen</h4>
+                            <div class="rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p>"The specific donation feature allowed me to support a cause close to my heart. The updates I receive make me feel connected to the impact."</p>
+                    <div class="testimonial-badge">
+                        <i class="fas fa-hands-helping"></i>
+                        <span>Specific Donor</span>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card enhanced-testimonial-card">
+                    <div class="testimonial-header">
+                        <div class="user-avatar">
+                            <img src="https://randomuser.me/api/portraits/women/67.jpg" alt="Emma">
+                        </div>
+                        <div class="user-info">
+                            <h4>Emma Rodriguez</h4>
+                            <div class="rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p>"As a first-time donor, I was impressed by how easy the process was. The platform made me feel confident about where my money was going."</p>
+                    <div class="testimonial-badge">
+                        <i class="fas fa-certificate"></i>
+                        <span>First-time Donor</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Enhanced Modal -->
+    <div id="modalOverlay" class="modal-overlay enhanced-modal-overlay">
+        <div class="modal enhanced-modal" id="modalBox">
+            <div class="modal-header">
+                <h3 id="modalTitle">Make Your Donation</h3>
+                <button class="modal-close" id="modalClose">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div id="modalContent" class="modal-content"></div>
+        </div>
+    </div>
+
+    <!-- Enhanced Scroll to Top Button -->
+    <button class="scroll-top enhanced-scroll-top" aria-label="Scroll to top" title="Back to top">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <script src="app.js"></script>
+    <script>
+        // Enhanced counter animation for charity stats
+        const charityCounters = document.querySelectorAll('.charity-stats-hero .stat-number');
+        let charityCountersStarted = false;
+
+        function animateCharityCounter(counterEl) {
+            const target = parseInt(counterEl.getAttribute('data-target'), 10);
+            const duration = 2000;
+            const start = 0;
+            const startTime = performance.now();
+
+            function update(now) {
+                const progress = Math.min((now - startTime) / duration, 1);
+                const easeOutQuart = 1 - Math.pow(1 - progress, 4);
+                const value = Math.floor(start + (target - start) * easeOutQuart);
+                counterEl.textContent = value.toLocaleString();
+                
+                if (progress < 1) {
+                    requestAnimationFrame(update);
+                } else {
+                    counterEl.classList.add('counter-complete');
+                }
+            }
+
+            requestAnimationFrame(update);
+        }
+
+        function maybeStartCharityCounters() {
+            if (charityCountersStarted) return;
+            const statsSection = document.querySelector('.charity-stats-hero');
+            if (statsSection && statsSection.getBoundingClientRect().top < window.innerHeight - 100) {
+                charityCounters.forEach((counter, index) => {
+                    setTimeout(() => animateCharityCounter(counter), index * 200);
+                });
+                charityCountersStarted = true;
+            }
+        }
+
+        // Enhanced reveal animation for charity cards
+        const charityElements = document.querySelectorAll('.enhanced-charity-card, .enhanced-impact-item, .testimonial-card');
+        
+        function handleCharityReveal() {
+            charityElements.forEach(el => {
+                const rect = el.getBoundingClientRect();
+                const windowHeight = window.innerHeight;
+                
+                if (rect.top < windowHeight - 100) {
+                    el.classList.add('visible');
+                }
+            });
+        }
+
+        // Event listeners
+        window.addEventListener('scroll', () => {
+            maybeStartCharityCounters();
+            handleCharityReveal();
+        });
+
+        // Initialize on load
+        document.addEventListener('DOMContentLoaded', () => {
+            maybeStartCharityCounters();
+            handleCharityReveal();
+        });
+
+        // Enhanced modal functionality
+        const modalOverlay = document.getElementById('modalOverlay');
+        const modalClose = document.getElementById('modalClose');
+
+        if (modalClose) {
+            modalClose.addEventListener('click', () => {
+                modalOverlay.classList.remove('show');
+            });
+        }
+
+        if (modalOverlay) {
+            modalOverlay.addEventListener('click', (e) => {
+                if (e.target === modalOverlay) {
+                    modalOverlay.classList.remove('show');
+                }
+            });
+        }
+    </script>
+</body>
+</html>

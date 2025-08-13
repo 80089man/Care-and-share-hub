@@ -1,0 +1,589 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Health Care - Care & Share Hub</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Enhanced Background floating blobs -->
+    <div class="bg-shapes" aria-hidden="true">
+        <div class="blob b1 parallax-el"></div>
+        <div class="blob b2 parallax-el"></div>
+        <div class="blob b3 parallax-el"></div>
+        <div class="blob b4 parallax-el"></div>
+        <div class="blob b5 parallax-el"></div>
+    </div>
+
+    <!-- Enhanced Header -->
+    <header class="enhanced-header">
+        <div class="header-content">
+            <h1 class="logo-text">
+                <i class="fas fa-heartbeat"></i> Care & Share Hub
+            </h1>
+            <nav class="enhanced-nav">
+                <a href="index.html" class="nav-link">
+                    <i class="fas fa-home"></i>
+                    <span>Home</span>
+                </a>
+                <a href="healthcare.html" class="nav-link active">
+                    <i class="fas fa-heartbeat"></i>
+                    <span>Health Care</span>
+                </a>
+                <a href="charity.html" class="nav-link">
+                    <i class="fas fa-hands-helping"></i>
+                    <span>Charity</span>
+                </a>
+                <a href="index.html#contact" class="nav-link">
+                    <i class="fas fa-envelope"></i>
+                    <span>Contact</span>
+                </a>
+            </nav>
+        </div>
+        <div class="header-glow"></div>
+    </header>
+
+    <!-- Enhanced Healthcare Hero Section -->
+    <section class="healthcare-hero enhanced-healthcare-hero">
+        <div class="healthcare-hero-content">
+            <div class="healthcare-badge">
+                <i class="fas fa-shield-alt"></i>
+                <span>Professional Healthcare Services</span>
+            </div>
+            
+            <h2 class="healthcare-title">
+                <span class="title-line">Your Health,</span>
+                <span class="title-highlight">Our Priority</span>
+            </h2>
+            
+            <p class="healthcare-description">
+                Access to personalized health tips, easy appointment booking, and professional medical care. 
+                <span class="highlight-text">Your wellness journey starts here.</span>
+            </p>
+            
+            <div class="healthcare-stats-hero">
+                <div class="stat-item">
+                    <span class="stat-number" data-target="1250">0</span>
+                    <span class="stat-label">Patients Helped</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" data-target="15">0</span>
+                    <span class="stat-label">Min to Confirm</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" data-target="240">0</span>
+                    <span class="stat-label">Partner Clinics</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" data-target="98">0</span>
+                    <span class="stat-label">% Satisfaction</span>
+                </div>
+            </div>
+            
+            <div class="healthcare-cta-group">
+                <a href="#booking" class="healthcare-cta primary-cta">
+                    <i class="fas fa-calendar-check"></i>
+                    <span>Book Appointment</span>
+                    <div class="cta-glow"></div>
+                </a>
+                <a href="#services" class="healthcare-cta secondary-cta">
+                    <i class="fas fa-stethoscope"></i>
+                    <span>View Services</span>
+                </a>
+            </div>
+        </div>
+        
+        <!-- Floating elements -->
+        <div class="floating-elements">
+            <div class="float-icon heart-icon"></div>
+            <div class="float-icon cross-icon"></div>
+            <div class="float-icon pill-icon"></div>
+        </div>
+    </section>
+
+    <!-- Enhanced Wave Separator -->
+    <div class="wave-separator" aria-hidden="true">
+        <svg viewBox="0 0 1440 120" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+            <path d="M0,64L80,69.3C160,75,320,85,480,90.7C640,96,800,96,960,85.3C1120,75,1280,53,1360,42.7L1440,32L1440,120L1360,120C1280,120,1120,120,960,120C800,120,640,120,480,120C320,120,160,120,80,120L0,120Z" fill="#f9f9ff"></path>
+        </svg>
+    </div>
+
+    <!-- Enhanced Services Section -->
+    <section id="services" class="healthcare-services enhanced-healthcare-services">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">
+                    <i class="fas fa-user-md"></i>
+                    Our Healthcare Services
+                </h2>
+                <p class="section-subtitle">Comprehensive medical care tailored to your needs</p>
+            </div>
+            
+            <div class="services-grid enhanced-services-grid">
+                <div class="service-card enhanced-service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-user-md"></i>
+                    </div>
+                    <h4>General Practice</h4>
+                    <p>Comprehensive primary care including routine check-ups, vaccinations, and preventive care for all ages.</p>
+                    <div class="service-features">
+                        <span class="feature-tag">Check-ups</span>
+                        <span class="feature-tag">Vaccinations</span>
+                        <span class="feature-tag">Preventive Care</span>
+                    </div>
+                    <button class="service-book-btn">
+                        <i class="fas fa-calendar-plus"></i>
+                        <span>Book Now</span>
+                    </button>
+                </div>
+                
+                <div class="service-card enhanced-service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <h4>Cardiology</h4>
+                    <p>Expert heart care including diagnostic tests, treatment plans, and ongoing cardiac health monitoring.</p>
+                    <div class="service-features">
+                        <span class="feature-tag">ECG Tests</span>
+                        <span class="feature-tag">Heart Monitoring</span>
+                        <span class="feature-tag">Treatment Plans</span>
+                    </div>
+                    <button class="service-book-btn">
+                        <i class="fas fa-calendar-plus"></i>
+                        <span>Book Now</span>
+                    </button>
+                </div>
+                
+                <div class="service-card enhanced-service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-allergies"></i>
+                    </div>
+                    <h4>Dermatology</h4>
+                    <p>Skin health specialists providing treatment for various skin conditions, allergies, and cosmetic procedures.</p>
+                    <div class="service-features">
+                        <span class="feature-tag">Skin Care</span>
+                        <span class="feature-tag">Allergy Testing</span>
+                        <span class="feature-tag">Cosmetic Procedures</span>
+                    </div>
+                    <button class="service-book-btn">
+                        <i class="fas fa-calendar-plus"></i>
+                        <span>Book Now</span>
+                    </button>
+                </div>
+                
+                <div class="service-card enhanced-service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-bone"></i>
+                    </div>
+                    <h4>Orthopedics</h4>
+                    <p>Musculoskeletal care including joint pain, sports injuries, and rehabilitation programs.</p>
+                    <div class="service-features">
+                        <span class="feature-tag">Joint Care</span>
+                        <span class="feature-tag">Sports Injuries</span>
+                        <span class="feature-tag">Rehabilitation</span>
+                    </div>
+                    <button class="service-book-btn">
+                        <i class="fas fa-calendar-plus"></i>
+                        <span>Book Now</span>
+                    </button>
+                </div>
+                
+                <div class="service-card enhanced-service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h4>Neurology</h4>
+                    <p>Specialized care for neurological conditions, brain health, and nervous system disorders.</p>
+                    <div class="service-features">
+                        <span class="feature-tag">Brain Health</span>
+                        <span class="feature-tag">Nerve Disorders</span>
+                        <span class="feature-tag">Specialized Care</span>
+                    </div>
+                    <button class="service-book-btn">
+                        <i class="fas fa-calendar-plus"></i>
+                        <span>Book Now</span>
+                    </button>
+                </div>
+                
+                <div class="service-card enhanced-service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-baby"></i>
+                    </div>
+                    <h4>Pediatrics</h4>
+                    <p>Comprehensive healthcare for children from birth through adolescence with specialized pediatric care.</p>
+                    <div class="service-features">
+                        <span class="feature-tag">Child Care</span>
+                        <span class="feature-tag">Development</span>
+                        <span class="feature-tag">Vaccinations</span>
+                    </div>
+                    <button class="service-book-btn">
+                        <i class="fas fa-calendar-plus"></i>
+                        <span>Book Now</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Enhanced Booking Section -->
+    <section id="booking" class="healthcare-booking enhanced-healthcare-booking">
+        <div class="container">
+            <div class="booking-content">
+                <div class="booking-info">
+                    <h2><i class="fas fa-calendar-check"></i> Book Your Appointment</h2>
+                    <p>Tell us about your needs and we'll match you with the right specialist. Average confirmation in under 15 minutes.</p>
+                    
+                    <div class="booking-badges">
+                        <span class="booking-badge">
+                            <i class="fas fa-circle"></i>
+                            Live Availability
+                        </span>
+                        <span class="booking-badge">
+                            <i class="fas fa-shield-alt"></i>
+                            Secure & Private
+                        </span>
+                        <span class="booking-badge">
+                            <i class="fas fa-clock"></i>
+                            Quick Confirmation
+                        </span>
+                    </div>
+                    
+                    <div class="booking-benefits">
+                        <h4>Why Choose Our Platform?</h4>
+                        <ul>
+                            <li><i class="fas fa-check"></i> Licensed specialists and verified clinics</li>
+                            <li><i class="fas fa-check"></i> Reminders and calendar sync included</li>
+                            <li><i class="fas fa-check"></i> Secure and private medical data</li>
+                            <li><i class="fas fa-check"></i> 24/7 customer support</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="booking-form-container">
+                    <form id="healthcare-appointment-form" class="enhanced-booking-form">
+                        <div class="form-group">
+                            <label for="hc-name">Full Name</label>
+                            <input id="hc-name" type="text" placeholder="Your full name" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="hc-email">Email Address</label>
+                            <input id="hc-email" type="email" placeholder="you@example.com" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="hc-phone">Phone Number</label>
+                            <input id="hc-phone" type="tel" placeholder="Your phone number" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="hc-date">Preferred Date</label>
+                            <input id="hc-date" type="date" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="hc-time">Preferred Time</label>
+                            <select id="hc-time" required>
+                                <option value="">Select time</option>
+                                <option value="09:00">9:00 AM</option>
+                                <option value="10:00">10:00 AM</option>
+                                <option value="11:00">11:00 AM</option>
+                                <option value="14:00">2:00 PM</option>
+                                <option value="15:00">3:00 PM</option>
+                                <option value="16:00">4:00 PM</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="hc-specialty">Specialty</label>
+                            <select id="hc-specialty" required>
+                                <option value="">Select specialty</option>
+                                <option value="general">General Practitioner</option>
+                                <option value="cardiology">Cardiology</option>
+                                <option value="dermatology">Dermatology</option>
+                                <option value="orthopedics">Orthopedics</option>
+                                <option value="neurology">Neurology</option>
+                                <option value="pediatrics">Pediatrics</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="hc-message">Additional Notes</label>
+                            <textarea id="hc-message" placeholder="Any specific concerns or requirements..." rows="3"></textarea>
+                        </div>
+                        
+                        <button type="submit" class="submit-btn">
+                            <i class="fas fa-paper-plane"></i>
+                            <span>Request Booking</span>
+                        </button>
+                    </form>
+                    
+                    <div class="emergency-note">
+                        <i class="fas fa-exclamation-triangle"></i>
+                        <span>Emergency? Please call your local emergency number immediately.</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Enhanced Health Tips Section -->
+    <section class="health-tips enhanced-health-tips">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">
+                    <i class="fas fa-lightbulb"></i>
+                    Daily Health Tips
+                </h2>
+                <p class="section-subtitle">Simple habits for a healthier lifestyle</p>
+            </div>
+            
+            <div class="tips-grid">
+                <div class="tip-card enhanced-tip-card">
+                    <div class="tip-icon">
+                        <i class="fas fa-tint"></i>
+                    </div>
+                    <h4>Stay Hydrated</h4>
+                    <p>Drink 500ml of water first thing in the morning to kickstart your metabolism and improve energy levels.</p>
+                    <div class="tip-time">
+                        <i class="fas fa-clock"></i>
+                        <span>Morning Routine</span>
+                    </div>
+                </div>
+                
+                <div class="tip-card enhanced-tip-card">
+                    <div class="tip-icon">
+                        <i class="fas fa-walking"></i>
+                    </div>
+                    <h4>Move More</h4>
+                    <p>Take a 10-minute walk after each meal to improve digestion and maintain healthy blood sugar levels.</p>
+                    <div class="tip-time">
+                        <i class="fas fa-clock"></i>
+                        <span>After Meals</span>
+                    </div>
+                </div>
+                
+                <div class="tip-card enhanced-tip-card">
+                    <div class="tip-icon">
+                        <i class="fas fa-bed"></i>
+                    </div>
+                    <h4>Quality Sleep</h4>
+                    <p>Aim for 7-9 hours of consistent sleep each night to support immune function and mental health.</p>
+                    <div class="tip-time">
+                        <i class="fas fa-clock"></i>
+                        <span>Night Routine</span>
+                    </div>
+                </div>
+                
+                <div class="tip-card enhanced-tip-card">
+                    <div class="tip-icon">
+                        <i class="fas fa-carrot"></i>
+                    </div>
+                    <h4>Eat Colorful</h4>
+                    <p>Include colorful vegetables in every meal to get a variety of essential vitamins and antioxidants.</p>
+                    <div class="tip-time">
+                        <i class="fas fa-clock"></i>
+                        <span>Every Meal</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Enhanced Testimonials Section -->
+    <section class="healthcare-testimonials">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">
+                    <i class="fas fa-star"></i>
+                    Patient Stories
+                </h2>
+                <p class="section-subtitle">Hear from our satisfied patients</p>
+            </div>
+            
+            <div class="testimonials-grid">
+                <div class="testimonial-card enhanced-testimonial-card">
+                    <div class="testimonial-header">
+                        <div class="user-avatar">
+                            <img src="https://randomuser.me/api/portraits/women/28.jpg" alt="Maria">
+                        </div>
+                        <div class="user-info">
+                            <h4>Maria Santos</h4>
+                            <div class="rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p>"The booking process was incredibly smooth. I got an appointment within 15 minutes and the doctor was excellent. Highly recommend!"</p>
+                    <div class="testimonial-badge">
+                        <i class="fas fa-user-check"></i>
+                        <span>General Care</span>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card enhanced-testimonial-card">
+                    <div class="testimonial-header">
+                        <div class="user-avatar">
+                            <img src="https://randomuser.me/api/portraits/men/35.jpg" alt="David">
+                        </div>
+                        <div class="user-info">
+                            <h4>David Chen</h4>
+                            <div class="rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p>"The cardiology specialist was very thorough and professional. The follow-up care has been exceptional."</p>
+                    <div class="testimonial-badge">
+                        <i class="fas fa-heart"></i>
+                        <span>Cardiology</span>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card enhanced-testimonial-card">
+                    <div class="testimonial-header">
+                        <div class="user-avatar">
+                            <img src="https://randomuser.me/api/portraits/women/42.jpg" alt="Sarah">
+                        </div>
+                        <div class="user-info">
+                            <h4>Sarah Johnson</h4>
+                            <div class="rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p>"As a busy mom, the quick booking and reminder system has been a lifesaver. The pediatric care is outstanding."</p>
+                    <div class="testimonial-badge">
+                        <i class="fas fa-baby"></i>
+                        <span>Pediatrics</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Enhanced Scroll to Top Button -->
+    <button class="scroll-top enhanced-scroll-top" aria-label="Scroll to top" title="Back to top">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <!-- Enhanced Toast Notification -->
+    <div id="healthcareToast" class="enhanced-toast" role="status" aria-live="polite">
+        <i class="fas fa-check-circle"></i>
+        <span>Booking request sent successfully! We'll confirm shortly.</span>
+    </div>
+
+    <script>
+        // Enhanced counter animation for healthcare stats
+        const healthcareCounters = document.querySelectorAll('.healthcare-stats-hero .stat-number');
+        let healthcareCountersStarted = false;
+
+        function animateHealthcareCounter(counterEl) {
+            const target = parseInt(counterEl.getAttribute('data-target'), 10);
+            const duration = 2000;
+            const start = 0;
+            const startTime = performance.now();
+
+            function update(now) {
+                const progress = Math.min((now - startTime) / duration, 1);
+                const easeOutQuart = 1 - Math.pow(1 - progress, 4);
+                const value = Math.floor(start + (target - start) * easeOutQuart);
+                counterEl.textContent = value.toLocaleString();
+                
+                if (progress < 1) {
+                    requestAnimationFrame(update);
+                } else {
+                    counterEl.classList.add('counter-complete');
+                }
+            }
+
+            requestAnimationFrame(update);
+        }
+
+        function maybeStartHealthcareCounters() {
+            if (healthcareCountersStarted) return;
+            const statsSection = document.querySelector('.healthcare-stats-hero');
+            if (statsSection && statsSection.getBoundingClientRect().top < window.innerHeight - 100) {
+                healthcareCounters.forEach((counter, index) => {
+                    setTimeout(() => animateHealthcareCounter(counter), index * 200);
+                });
+                healthcareCountersStarted = true;
+            }
+        }
+
+        // Enhanced reveal animation for healthcare cards
+        const healthcareElements = document.querySelectorAll('.enhanced-service-card, .enhanced-tip-card, .testimonial-card');
+        
+        function handleHealthcareReveal() {
+            healthcareElements.forEach(el => {
+                const rect = el.getBoundingClientRect();
+                const windowHeight = window.innerHeight;
+                
+                if (rect.top < windowHeight - 100) {
+                    el.classList.add('visible');
+                }
+            });
+        }
+
+        // Enhanced form submission
+        const healthcareForm = document.getElementById('healthcare-appointment-form');
+        const healthcareToast = document.getElementById('healthcareToast');
+
+        if (healthcareForm) {
+            healthcareForm.addEventListener('submit', function(e) {
+                e.preventDefault();
+                
+                // Show success toast
+                healthcareToast.classList.add('show');
+                setTimeout(() => {
+                    healthcareToast.classList.remove('show');
+                }, 3000);
+                
+                // Reset form
+                this.reset();
+            });
+        }
+
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Event listeners
+        window.addEventListener('scroll', () => {
+            maybeStartHealthcareCounters();
+            handleHealthcareReveal();
+        });
+
+        // Initialize on load
+        document.addEventListener('DOMContentLoaded', () => {
+            maybeStartHealthcareCounters();
+            handleHealthcareReveal();
+        });
+    </script>
+</body>
+</html>
